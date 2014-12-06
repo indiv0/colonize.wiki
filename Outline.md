@@ -64,9 +64,8 @@
 
 Main Menu Format
 
-*Centered.
-
-- Singleplayer
-- Multiplayer
-- Settings
-- Credits
+*Center Spaced
+    *Singleplayer
+    *Multiplayer
+    *Settings
+    *Credits
