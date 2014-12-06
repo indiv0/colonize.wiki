@@ -59,3 +59,13 @@
     * focus shold be on infrastructure and local vassalization
         * vassalization via diplomacy and military force?
 * roadways and manufactories
+
+***IMPLEMENTATION***
+
+Main Menu Format
+*Centered.
+
+- Singleplayer
+- Multiplayer
+- Settings
+- Credits
