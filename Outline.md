@@ -64,7 +64,7 @@
 
 Main Menu Format
 
-*Center Spaced
+*Center Spaced, (bold?), (dark grey colour?)
    * Singleplayer
    * Multiplayer
    * Settings
