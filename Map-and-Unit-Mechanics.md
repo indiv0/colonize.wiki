@@ -1,0 +1,2 @@
+- Will settlers/workers have an income slider like EU4? or will they have a fixed price like AoE2?
+- asdf
