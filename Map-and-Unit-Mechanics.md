@@ -1,2 +1,6 @@
 - Will settlers/workers have an income slider like EU4? or will they have a fixed price like AoE2?
-- asdf
+- How many different behaviours should AI's have? (Hostile, Friendly, Co-operative, Hermit)
+- Will AI's have villages akin to the player's base of operations, or will they be generated waves of attackers and travellers.
+- How quickly should the player reach the endgame stages?
+- How much of a disadvantage will experienced players have over a beginner player? (Aoe2 vs. King of Tokyo)
+- Personally, John wants to have the game have a Rimworld type of feel, with a bit more of an Explore and Profit/Conquer/Strategize aspect.
