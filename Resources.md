@@ -1,0 +1,32 @@
+# Projects
+
+* [Pranz/Emperust](https://github.com/Pranz/Emperust)
+* [Reactor3 by not_mad_just_upset](https://www.reddit.com/r/roguelikedev/comments/1stcoj/reactor_3_a_stalkerfallout_inspired_roguelike/)
+* [Kyzrati/Cogmind](http://www.gridsagegames.com/cogmind/)
+* [Ultima Ratio Regum](http://www.ultimaratioregum.co.uk/game/info/)
+* [AngryLawyer/SuperMegaTag](https://github.com/AngryLawyer/SuperMegaTag)
+* [GBGamer/roguelike-rs](https://github.com/GBGamer/roguelike-rs)
+* [devilbuddy/rrl](https://github.com/devilbuddy/rrl)
+* [jffjs/cavers](https://github.com/jffjs/cavers)
+* [jaredonline/rust-roguelike](https://github.com/jaredonline/rust-roguelike)
+
+# Posts
+
+* [Kyzrati's post on Roguelike ASCII animations](https://www.reddit.com/r/gamedev/comments/246wa9/roguelike_ascii_animations/ch4jsjy)
+
+# Walkthroughs
+
+* [Complete Roguelike Tutorial, using Python & libtcod](http://www.roguebasin.com/index.php?title=Complete_Roguelike_Tutorial,_using_python%2Blibtcod)
+* [Cellular Automata Method for Generating Random Cave-Like Levels](http://www.roguebasin.com/index.php?title=Cellular_Automata_Method_for_Generating_Random_Cave-Like_Levels
+
+# Books
+
+* [Game Programming Patterns](http://gameprogrammingpatterns.com/contents.html)
+
+# Podcasts
+
+* [Roguelike Radio](http://www.roguelikeradio.com/)
+
+# Stack Overflow
+
+* [Procedural Map Generation with Biomes](https://gamedev.stackexchange.com/questions/31241/random-map-generation/31245#31245)
