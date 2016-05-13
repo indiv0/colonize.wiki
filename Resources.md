@@ -1,6 +1,7 @@
 # Projects
 
 * Games
+    * [DarkEld3r/rrthozopsi](https://github.com/DarkEld3r/rrthozopsi)
     * [rsaarelm/phage](https://github.com/rsaarelm)
     * [tedsta/reforge](https://github.com/tedsta/reforge)
     * [taiyaeix/pokemon-sapphire-redux](https://github.com/taiyaeix/pokemon-sapphire-redux)
