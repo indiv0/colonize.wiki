@@ -19,6 +19,7 @@
 * GUI Applications
     * [zmoshansky/rage](https://github.com/zmoshansky/rage)
     * [AngryLawyer/uo-data-viewer](https://github.com/AngryLawyer/uo-data-viewer)
+    * [PistonDevelopers/skeletal_animation](https://github.com/PistonDevelopers/skeletal_animation)
 
 # Posts
 
