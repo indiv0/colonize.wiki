@@ -30,3 +30,7 @@
 # Stack Overflow
 
 * [Procedural Map Generation with Biomes](https://gamedev.stackexchange.com/questions/31241/random-map-generation/31245#31245)
+
+# YouTube
+
+* [StoneQuest Microgeometry](https://www.youtube.com/watch?v=lXm5JWys55o)
