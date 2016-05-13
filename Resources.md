@@ -1,14 +1,16 @@
 # Projects
 
-* [Pranz/Emperust](https://github.com/Pranz/Emperust)
-* [Reactor3 by not_mad_just_upset](https://www.reddit.com/r/roguelikedev/comments/1stcoj/reactor_3_a_stalkerfallout_inspired_roguelike/)
-* [Kyzrati/Cogmind](http://www.gridsagegames.com/cogmind/)
-* [Ultima Ratio Regum](http://www.ultimaratioregum.co.uk/game/info/)
-* [AngryLawyer/SuperMegaTag](https://github.com/AngryLawyer/SuperMegaTag)
-* [GBGamer/roguelike-rs](https://github.com/GBGamer/roguelike-rs)
-* [devilbuddy/rrl](https://github.com/devilbuddy/rrl)
-* [jffjs/cavers](https://github.com/jffjs/cavers)
-* [jaredonline/rust-roguelike](https://github.com/jaredonline/rust-roguelike)
+* [taiyaeix/pokemon-sapphire-redux](https://github.com/taiyaeix/pokemon-sapphire-redux)
+* Roguelikes
+    * [Pranz/Emperust](https://github.com/Pranz/Emperust)
+    * [Reactor3 by not_mad_just_upset](https://www.reddit.com/r/roguelikedev/comments/1stcoj/reactor_3_a_stalkerfallout_inspired_roguelike/)
+    * [Kyzrati/Cogmind](http://www.gridsagegames.com/cogmind/)
+    * [Ultima Ratio Regum](http://www.ultimaratioregum.co.uk/game/info/)
+    * [AngryLawyer/SuperMegaTag](https://github.com/AngryLawyer/SuperMegaTag)
+    * [GBGamer/roguelike-rs](https://github.com/GBGamer/roguelike-rs)
+    * [devilbuddy/rrl](https://github.com/devilbuddy/rrl)
+    * [jffjs/cavers](https://github.com/jffjs/cavers)
+    * [jaredonline/rust-roguelike](https://github.com/jaredonline/rust-roguelike)
 
 # Posts
 
