@@ -18,6 +18,8 @@
         * [devilbuddy/rrl](https://github.com/devilbuddy/rrl)
         * [jffjs/cavers](https://github.com/jffjs/cavers)
         * [jaredonline/rust-roguelike](https://github.com/jaredonline/rust-roguelike)
+* Libraries
+    * [tioover/rier](https://github.com/tioover/rier)
 * GUI Applications
     * [zmoshansky/rage](https://github.com/zmoshansky/rage)
     * [AngryLawyer/uo-data-viewer](https://github.com/AngryLawyer/uo-data-viewer)
